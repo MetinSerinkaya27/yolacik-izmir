@@ -1,0 +1,6 @@
+__pycache__/ 
+*.env 
+ai_engine/data/ 
+node_modules/ 
+*.pkl 
+*.h5 
